@@ -44,6 +44,7 @@ def add_food_item(request):
 
 @api_view(['GET'])
 def list_food_item(request):
-    food = Food.objects.all()
-    serializer = FoodSerializer(food, many=True)
+    foods = Food.objects.all()
+    serializer = FoodSerializer(foods, many=True)
     return Response(serializer.data)
+

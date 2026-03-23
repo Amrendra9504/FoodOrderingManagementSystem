@@ -95,7 +95,7 @@ const AdminSidebar = () => {
               Add Food Item
             </Link>
             <Link
-              to="/admin-food-item"
+              to="/manage-food"
               className="list-group-item list-group-item-action bg-dark text-white border-0"
             >
               Manage Food Item
